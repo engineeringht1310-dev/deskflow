@@ -1,0 +1,83 @@
+
+/* =====================================
+   DESKFLOW - GLOBAL STYLES
+   ===================================== */
+
+/* 1. Design variables */
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+
+  color: #f1f2f7;
+  background: #0f1117;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --bg-main: #0f1117;
+  --bg-sidebar: #151821;
+  --bg-card: #191d28;
+  --bg-hover: #222735;
+
+  --text-primary: #f1f2f7;
+  --text-secondary: #9298a9;
+
+  --accent: #8b7cff;
+  --accent-hover: #7564ee;
+
+  --border: #292e3b;
+
+  --radius: 12px;
+}
+
+/* 2. Universal reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. Main document */
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-primary);
+}
+
+/* 4. React root container */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* 5. Form controls */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* 6. Buttons */
+
+button {
+  cursor: pointer;
+}
+
+/* 7. Links */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
